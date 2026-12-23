@@ -417,7 +417,7 @@ export default function App() {
           <a aria-label="Instagram" href="https://www.instagram.com/" target="_blank" rel="noreferrer">◎</a>
           <a aria-label="Facebook" href="https://www.facebook.com/" target="_blank" rel="noreferrer">f</a>
           <a aria-label="WhatsApp" href={BOOK} target="_blank" rel="noreferrer">✆</a>
-          <a aria-label="Directions" href="https://www.google.com/maps/search/?api=1&query=Care+Batrisi+Multispeciality+Dental+Clinic+&+Implant+Centre+Vastrapur+Ahmedabad" target="_blank" rel="noreferrer">⌖</a>
+          <a aria-label="Directions" href="https://www.google.com/maps/search/?api=1&query=Care+Batrisi+Multispeciality+Dental+Clinic+%26+Implant+Centre+Vastrapur+Ahmedabad" target="_blank" rel="noreferrer">⌖</a>
         </span>
       </footer>
 
