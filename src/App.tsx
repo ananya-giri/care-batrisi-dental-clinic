@@ -414,7 +414,6 @@ export default function App() {
         <span>Care Batrisi Multispeciality Dental Clinic &amp; Implant Centre · Vastrapur, Ahmedabad</span>
         <span>Get Patients · Grow Trust · Manage Seamlessly</span>
         <span className="socials">
-          <a aria-label="Instagram" href="https://www.instagram.com/" target="_blank" rel="noreferrer">◎</a>
           <a aria-label="Facebook" href="https://www.facebook.com/" target="_blank" rel="noreferrer">f</a>
           <a aria-label="WhatsApp" href={BOOK} target="_blank" rel="noreferrer">✆</a>
           <a aria-label="Directions" href="https://www.google.com/maps/search/?api=1&query=Care+Batrisi+Multispeciality+Dental+Clinic+%26+Implant+Centre+Vastrapur+Ahmedabad" target="_blank" rel="noreferrer">⌖</a>
